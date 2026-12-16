@@ -17,7 +17,7 @@ promt = ChatPromptTemplate.from_template(
 # 3. Output
 parser = StrOutputParser()
 
-#  4 . Fromat runnable squencee
+#  4 . Fromat Runnable squencee
 
 chain = promt | model |  parser
 
