@@ -4,3 +4,4 @@ langchain-huggingface
 huggingface-hub
 transformers
 python-dotenv
+langchain-community
