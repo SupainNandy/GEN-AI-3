@@ -10,7 +10,7 @@ from rich import print
 #Creating a tool
 @tool
 def get_text_length(text:str)->int:
-    """Return the number of charecter in a given text"""
+    """Return the number of charecter in a given text""" #docs string
     return len(text)
 
 
